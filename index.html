@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Acre Farm</title>
+    <!-- The next line is where I have linked my Favicon IO icon -->
+    <link rel="icon" href="/Images/Logo.png">
+    <!-- Linking my CSS Stylesheet here so that I can style my webpage -->
+    <link rel="stylesheet" href="/stylesheet/stylesheet1.css">
+    
+</head>
+<body>
+    <header>
+        <!-- Creating a new class "Heading" so that i can edit various attributes in my stylesheet such as font-size, font-family... -->
+    <div class="Heading">
+        <h1>Green Acre Farm</h1>
+        <h2>Home Page</h2>
+    </div>
+    <!-- Specifying the height and width of my logo here and creating a section for it, i.e. a div. -->
+        <div class="logo">
+        <img src="/Images/Logo.png" alt="Logo"> 
+        </div>
+    </header>
+    <!-- This div will be where my navigation pane goes. Ive used an unordered list here where <li> represents each item in the list
+        i.e. each page that the user will be able to access. The <a href... refers to the webpage link. This allows users to easily navigate from
+        one page to another by simply clicking the button on the navbar which is a link. -->
+     <nav class = "navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href ="ourshop.html">Our Shop</a></li>
+            <li><a href="pettingzoo.html">Petting Zoo</a></li>
+            <li><a href="thecafe.html">The Cafe</a></li>
+            <li><a href ="playpark.html">Play Park</a></li>
+            <li><a href="Walks&Trails.html">Walks and Trails</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+    </nav>
+<!-- "grid-container" is what I will use here to define the structure of thr webpage. By using a div here I can "split" the contents of the header
+ fron the contents of the body. This will let me do things like display: grid; This is like a big box that everything else will go into -->
+    <div class="grid-container">  
+        <!-- Since i've decided to use a grid layout, each of these divs are essentially telling my webpage where to start a new row/column -->
+        <div class="pictureone">
+            <!-- NOTE: All images contain the alt-text information to meet W3C Standards -->
+            <img src="/Images/Scottishfarm.jpg" alt="Picture of the farm" >
+        </div>
+        <div class="box intro">
+            <h2>Small Introduction</h2>
+            <p>Whether it is your first time hearing about us,
+                or you love our farm and the attractions that are here to see,
+                Green Acre farm is the perfect place to relax and spend time with your family. <br>
+                We offer a wide range of attractions for all customers. So whether you're here to 
+                enjoy a delicious meal from our cafe or shop for fresh produce
+                from our visitor shop, at Green Acre we have something for everyone
+            </p>
+        </div> 
+        <!-- Same as pictureone, this div is telling the webpage to create a new row/column -->
+       <div class="picturetwo">
+            <img src="/Images/Selkirk.png" alt="Picture of Selkirk" >
+        </div>
+        <div class="box Information">
+            <h2>What can you expect to find?</h2>
+            <p>
+                Our visitor shop sells fresh produce and unique gifts at great prices,
+                we have a petting zoo with animals that would be perfect for a day out with the kids
+                or a little trip to somewhere new! Hungry? Pop in to our
+                cafe that serves a wide range of delicious meals, from our
+                tradtional english breakfast to our pie with peas!
+                We know little ones like to run around, so our playpark has everything they need. With seating areas and climbing frames 
+                our playpark is perfect for picnics and will keep your little ones happy and entertained during your visit! 
+                Do you want a more scenic visit? We have a variety of walks and trails that help you get your steps in 
+                while also offering you the beautiful scenery unique to Selkirk! 
+            </p>
+        </div>
+       
+    </div>
+    <!-- Creating a division at the bottom of the page where important information can go.
+     Again, much like picture one and picture two, I've used multiply divs so that the layout sits nicely and each piece of information
+     has its own column -->
+   <div class="footer">
+            <div class="footercontainer">
+                <div class="footer-column">
+                <h2>Address</h2>
+                <h3>Green Acre Farm</h3>
+                <h3>123</h3>
+                <h3>Farmers Road</h3>
+                <h3>Selkirk</h3>
+                <h3>TD7 4AA</h3>
+                <h3>Scotland</h3>
+                </div>
+                
+                <div class="footer-column">
+                <h2>Opening Times</h2>
+                <h3>Weekdays: 10:30 to 19:30</h3>
+                <h3>Weekends: 10:30 to 20:30</h3>
+                </div>
+                
+                <div class="footer-column">
+                <h2>Copyright Information</h2>
+                <h3>@2026 GreenAcreFarms. All rights reserved.</h3>
+                </div>
+            </div>
+    </div>
+</body>
+</html>

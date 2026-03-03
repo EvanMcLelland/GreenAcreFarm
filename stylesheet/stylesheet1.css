@@ -1,0 +1,325 @@
+/* Heading is where I will style the very top section of my webpage */
+.Heading{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 15px;
+    min-height: 110px;
+}
+/* Here is where I will style the background of the header etc */
+header {
+  background-color: lightgreen;
+  width: 100%;
+  padding: 20px 0;
+  height: 100%;
+}
+/* This code here removes the browsers default margins and padding so that the edges of my webpage lie on the edge of the users screen
+i.e. (0,0) */
+body{
+    margin: 0;
+    padding: 0;
+}
+
+/* Typography for h1 and h3, this creates some nice styling while also keeping the website hierarchy clear */
+.Heading h1{
+    font-size: 40px;
+    margin: 0;
+}
+
+.Heading h3{
+    margin:0;
+}
+
+/* This here styles the navbar itself. Although I have used list-style-type here, I style the actual links and their text
+themselves in the next section. NOTE: list-style-type is where I have removed the bulletpoints from my "list" items since I want the
+format of a navigation bar and not a bulleted list */
+.navbar ul{
+    background-color: rgb(184, 173, 173);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+    min-height: 85px;
+    margin: 0; 
+    padding: 0; 
+    width: 100%;
+}
+
+/* Styling the links/"buttons" of my navigation bar */
+.navbar li {
+    display: block;
+    padding: 15px;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+}
+
+/* I used position: absolute here so that I could get my layout perfect, hence I've been able to use top:... and left:... */
+.logo img{
+    position:absolute;
+    top:10px;
+    left: 10px;
+    width:130px;
+    height:130px;
+}
+
+/* Styling my hyperlinks in the navbar
+Note: text-decoration: none allows me to get rid of the default underline that goes underneath links, 
+allowing me to give my navbar a more polished look */
+.navbar li a{
+    display:flex;
+    color:black;
+    font-weight: bold;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* Ive decided to go with a grid layout for the webpage.
+   This means that the body of my webpage is organised into rows and columns
+   I have used max-content here rather than pre-defining a fixed size so that the grid will stretch to the full-size of the contents
+   within it. e.g. I have a box that is X pixels then the grid will stretch to fit X px */
+.grid-container{
+    display: grid;
+    grid-template-columns: max-content max-content;
+    grid-template-rows:max-content max-content;
+    column-gap: 40px;
+    row-gap: 20px;    
+    padding: 40px;
+    max-width: 100%;
+    /* the margin line here centers my grid horizontally automatically  */
+    margin: 0 auto;
+    justify-content: center;
+    font-size: 15px;
+}
+
+/* This styling here is what wull be used to style each "box" inside my grid structure. I.e. my rows and columns */
+.box{
+    background-color: rgb(184, 173, 173);
+    color:black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border: 3px solid black;
+    width:450px;
+    height:340px;
+    box-shadow: 20px 20px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Typography */
+.box p{
+    font-size: 15px;
+    line-height: 1.5;
+    margin-left: 5px ;
+    
+}
+
+/* Here i am styling the picture that will go inside the box called "pictureone" */
+.pictureone img{
+     width:450px;
+    height:340px;
+    
+}
+
+/* Same as picture one, I am styling the picture that will go inside of picture two. 
+Its important to note the "img" tag, this tag tells my CSS style sheet to deal with the IMAGE going inside of the box and not the
+box itself  */
+
+.picturetwo img{
+   width:450px;
+    height:340px;
+    
+}
+
+/* This box will contain picture one */
+.pictureone{
+     width:450px;
+    height:340px;
+    border: 3px solid black;
+    box-shadow: 20px 20px 10px rgba(0, 0, 0, 0.3);
+   
+}
+
+/* This box will contain picture two */
+.picturetwo{
+     width:450px;
+    height:340px;
+    border: 3px solid black;
+    box-shadow: 20px 20px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Styling my footer here. Ive decided to go with a grid layout again as I have three main pieces of information I want to include.
+As i used divs in my HTML document I can easily create three columns and the webpage will set the layout accordingly */
+.footercontainer{
+    display: grid;
+    /* Note: border-top and border-bottom are what creates the "line" seen that splits up my page into sections  */
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: rgb(184, 173, 173);
+    height: fit-content; 
+    width: 100%;
+}
+
+/* Styling the individual columns */
+.footer-column{
+    
+    justify-items: center;
+}
+
+/* typography */
+.footer-column h3{
+    font-weight: lighter;
+    /* Note: line-height represents the spacing between one line and the next, the same as "line-spacing" in word processing */
+    line-height: 1.2;
+    margin: 0;
+    color:black;
+    font-size: 15px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* typography */
+.footer-column h2{
+    line-height: 1.2;
+    margin: 0;
+    color:black;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* typography */
+.services p{
+    /* Note the margins here are what I used to push my text around so that it sits the way I want it to and dosent clash too much with 
+    the borders I have around my boxes */
+    margin-top: 6px;
+    margin-bottom: 6px;
+    margin-left: 5px;
+    line-height: 1.6;
+   
+    
+}
+
+
+/* typography */
+.intro p{
+    /* resetting default paragraph margins so that my text sits tightly */
+    margin: 0;
+    margin-left: 5px;
+    line-height: 1.6;
+}
+
+/* styling the image inside the box "services", hence the img tag again/  */
+.services img{
+    /* flex here allows me to get my pictures sizing right while it is inside the services "container" */
+    display:flex;
+    /*  */
+    flex-direction: column;
+    max-height: 90px;
+    max-width: 90px;
+    border: 2px solid black;
+}
+
+/* Typography, red font used here to draw attention to the information being presented */
+.services h2{
+    color:red;
+    font-style: italic;
+    margin-left: 5px;
+}
+
+/* pushing image over a bit to fit my layout */
+.fruitboximage{
+    margin-left: 5px
+}
+
+/* pushing image over a bit to fit my layout */
+.whiskyimage{
+    margin-left: 5px;
+}
+
+/* pushing text over a bit to fit my layout */
+.intro h2{
+    margin-left: 5px;
+}
+
+/* pushing image over a bit to fit my layout */
+.larryimage{
+    margin-left: 5px
+}
+
+/* pushing image over a bit to fit my layout */
+.gerardimage{
+    margin-left: 5px;
+}
+
+/* Sizing my map and putting a border aroind it */
+.map{
+    width:450px;
+    height:340px;
+    border: 3px solid black;
+    margin-top: 350px;
+}
+
+@media screen and (max-width: 980px) {
+    
+    /* This here will allow the grid columns to stack vertically instead of side by side*/
+    .grid-container {
+        grid-template-columns: 1fr;
+        justify-content: center;
+    }
+
+    /* This here ensures that pictures and boxes do not "spill over" the screen */
+    .box, .pictureone, .picturetwo, .map, .pictureone img, .picturetwo img{
+        /* Note, a percentage is used here as not all phone/laptop screens are the same. Hence the components measured above will
+        scale appropiately depending on screen size */
+        width: 100%; 
+        /* Max-width acts as a limit here. Since the components mentioned above are designed to be 450px on a desktop screen,
+        on a phone-screen etc, this is the MAXIMUM width that they can reach */
+        max-width: 450px;  
+        height: auto;     
+        /* Prevents stretched images */
+    }
+
+    /* Ensures that all of the navbar links can still be accessed on a phone etc */
+    .navbar li {
+        font-size: 16px;   /* Slightly smaller text for phones */
+        padding: 10px;
+    }
+    
+    .navbar ul {
+        /* flex-wrap ensures that if space where to run out on a users screen the text can drop to another line */
+        flex-wrap: wrap;   
+        height: auto;
+    }
+
+    .Heading h1{
+        font-size: 16px;}
+            
+    }
+
+    .map{
+        margin-top: 370px;
+    }
+
+    .map iframe{
+        width:450px;
+        height: 340px;
+    }
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
